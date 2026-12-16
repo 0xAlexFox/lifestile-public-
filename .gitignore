@@ -1,0 +1,17 @@
+.DS_Store
+/Archive/
+/Ideas/
+/research/
+/interface_dev/
+/.codex/
+/AGENTS.md
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.xcresult
+*.store
+*.store-*
+*.sqlite
+*.sqlite-*
+*.mobileprovision
+.env*

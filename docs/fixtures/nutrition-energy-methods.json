@@ -1,0 +1,213 @@
+{
+  "scope": "E2.1 passport examples; not a claim of Swift implementation",
+  "resultUnit": "kcal/day",
+  "cases": [
+    {
+      "id": "hb-source-table4",
+      "method": "harris-benedict.roza-shizgal.1984",
+      "version": 1,
+      "inputs": {
+        "sex": "male",
+        "age": 50,
+        "weightKg": "70",
+        "heightCm": "170"
+      },
+      "expectedRestKcal": "1558.132"
+    },
+    {
+      "id": "hb-male",
+      "method": "harris-benedict.roza-shizgal.1984",
+      "version": 1,
+      "inputs": {
+        "sex": "male",
+        "age": 35,
+        "weightKg": "87",
+        "heightCm": "180"
+      },
+      "expectedRestKcal": "1919.026"
+    },
+    {
+      "id": "hb-female",
+      "method": "harris-benedict.roza-shizgal.1984",
+      "version": 1,
+      "inputs": {
+        "sex": "female",
+        "age": 35,
+        "weightKg": "87",
+        "heightCm": "180"
+      },
+      "expectedRestKcal": "1658.172"
+    },
+    {
+      "id": "schofield-male-18",
+      "method": "schofield.1985.weight.adult",
+      "version": 1,
+      "inputs": {
+        "sex": "male",
+        "age": 18,
+        "weightKg": "70"
+      },
+      "expectedRestKcal": "1746.19"
+    },
+    {
+      "id": "schofield-male-29",
+      "method": "schofield.1985.weight.adult",
+      "version": 1,
+      "inputs": {
+        "sex": "male",
+        "age": 29,
+        "weightKg": "70"
+      },
+      "expectedRestKcal": "1746.19"
+    },
+    {
+      "id": "schofield-male-30",
+      "method": "schofield.1985.weight.adult",
+      "version": 1,
+      "inputs": {
+        "sex": "male",
+        "age": 30,
+        "weightKg": "70"
+      },
+      "expectedRestKcal": "1676.14"
+    },
+    {
+      "id": "schofield-male-59",
+      "method": "schofield.1985.weight.adult",
+      "version": 1,
+      "inputs": {
+        "sex": "male",
+        "age": 59,
+        "weightKg": "70"
+      },
+      "expectedRestKcal": "1676.14"
+    },
+    {
+      "id": "schofield-male-60",
+      "method": "schofield.1985.weight.adult",
+      "version": 1,
+      "inputs": {
+        "sex": "male",
+        "age": 60,
+        "weightKg": "70"
+      },
+      "expectedRestKcal": "1407.47"
+    },
+    {
+      "id": "schofield-female-18",
+      "method": "schofield.1985.weight.adult",
+      "version": 1,
+      "inputs": {
+        "sex": "female",
+        "age": 18,
+        "weightKg": "70"
+      },
+      "expectedRestKcal": "1523.86"
+    },
+    {
+      "id": "schofield-female-29",
+      "method": "schofield.1985.weight.adult",
+      "version": 1,
+      "inputs": {
+        "sex": "female",
+        "age": 29,
+        "weightKg": "70"
+      },
+      "expectedRestKcal": "1523.86"
+    },
+    {
+      "id": "schofield-female-30",
+      "method": "schofield.1985.weight.adult",
+      "version": 1,
+      "inputs": {
+        "sex": "female",
+        "age": 30,
+        "weightKg": "70"
+      },
+      "expectedRestKcal": "1414.42"
+    },
+    {
+      "id": "schofield-female-59",
+      "method": "schofield.1985.weight.adult",
+      "version": 1,
+      "inputs": {
+        "sex": "female",
+        "age": 59,
+        "weightKg": "70"
+      },
+      "expectedRestKcal": "1414.42"
+    },
+    {
+      "id": "schofield-female-60",
+      "method": "schofield.1985.weight.adult",
+      "version": 1,
+      "inputs": {
+        "sex": "female",
+        "age": 60,
+        "weightKg": "70"
+      },
+      "expectedRestKcal": "1294.24"
+    },
+    {
+      "id": "owen-male",
+      "method": "owen.1986-1987.weight",
+      "version": 1,
+      "inputs": {
+        "sex": "male",
+        "age": 35,
+        "weightKg": "87"
+      },
+      "expectedRestKcal": "1766.4"
+    },
+    {
+      "id": "owen-female",
+      "method": "owen.1986-1987.weight",
+      "version": 1,
+      "inputs": {
+        "sex": "female",
+        "age": 35,
+        "weightKg": "70"
+      },
+      "expectedRestKcal": "1297.6"
+    },
+    {
+      "id": "cunningham-60",
+      "method": "cunningham.1980.lbm.simplified",
+      "version": 1,
+      "inputs": {
+        "sex": null,
+        "age": 35,
+        "weightKg": null,
+        "lbmKg": "60"
+      },
+      "expectedRestKcal": "1820"
+    },
+    {
+      "id": "cunningham-decimal",
+      "method": "cunningham.1980.lbm.simplified",
+      "version": 1,
+      "inputs": {
+        "sex": null,
+        "age": 35,
+        "weightKg": null,
+        "lbmKg": "55.2"
+      },
+      "expectedRestKcal": "1714.4"
+    },
+    {
+      "id": "hb-habitual-adjustment",
+      "method": "harris-benedict.roza-shizgal.1984",
+      "version": 1,
+      "inputs": {
+        "sex": "male",
+        "age": 35,
+        "weightKg": "87",
+        "heightCm": "180",
+        "activityFactor": "1.4",
+        "goalAdjustmentKcal": "-300"
+      },
+      "expectedRestKcal": "1919.026",
+      "expectedGoalKcal": "2386.6364"
+    }
+  ]
+}

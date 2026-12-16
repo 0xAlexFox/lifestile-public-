@@ -1,0 +1,705 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6EAA20261206000000000008 /* NutritionActivitySettingsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EAA20261206000000000008 /* NutritionActivitySettingsUITests.swift */; };
+		6EAA20261206000000000010 /* NutritionSummaryUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EAA20261206000000000010 /* NutritionSummaryUITests.swift */; };
+		6EAA20261206000000000004 /* NutritionActiveEnergyUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EAA20261206000000000004 /* NutritionActiveEnergyUITests.swift */; };
+		100000000000000000000101 /* LifestyleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000201 /* LifestyleApp.swift */; };
+		100000000000000000000103 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000203 /* Assets.xcassets */; };
+		B18000000000000000000101 /* BodyMeasurements/Domain/BodyMeasurementDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000201 /* BodyMeasurements/Domain/BodyMeasurementDraft.swift */; };
+		B18000000000000000000102 /* BodyMeasurements/Import/InBodyPageLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000202 /* BodyMeasurements/Import/InBodyPageLayout.swift */; };
+		B18000000000000000000103 /* BodyMeasurements/Import/InBodyPDFParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000203 /* BodyMeasurements/Import/InBodyPDFParser.swift */; };
+		B18000000000000000000104 /* InBodyPDFParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000204 /* InBodyPDFParserTests.swift */; };
+		B18000000000000000000105 /* BodyMeasurements/Domain/BodyMeasurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000205 /* BodyMeasurements/Domain/BodyMeasurement.swift */; };
+		B18000000000000000000106 /* BodyMeasurements/Storage/BodyMeasurementStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000206 /* BodyMeasurements/Storage/BodyMeasurementStore.swift */; };
+		B18000000000000000000107 /* BodyMeasurements/Storage/BodyMeasurementBackup.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000207 /* BodyMeasurements/Storage/BodyMeasurementBackup.swift */; };
+		B18000000000000000000108 /* BodyMeasurementStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000208 /* BodyMeasurementStoreTests.swift */; };
+		B18000000000000000000119 /* BodyMeasurementHistoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000219 /* BodyMeasurementHistoryTests.swift */; };
+		B18000000000000000000120 /* BodyMeasurementReviewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000220 /* BodyMeasurementReviewTests.swift */; };
+		B18000000000000000000109 /* BodyMeasurements/Import/BodyPDFFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000209 /* BodyMeasurements/Import/BodyPDFFile.swift */; };
+		B18000000000000000000110 /* BodyMeasurements/UI/BodyMeasurementProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000210 /* BodyMeasurements/UI/BodyMeasurementProgress.swift */; };
+		B18000000000000000000111 /* BodyMeasurements/UI/BodyMeasurementReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000211 /* BodyMeasurements/UI/BodyMeasurementReview.swift */; };
+		B18000000000000000000112 /* BodyMeasurements/UI/BodyMeasurementImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000212 /* BodyMeasurements/UI/BodyMeasurementImportView.swift */; };
+		B18000000000000000000113 /* BodyMeasurements/UI/BodyCompositionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000213 /* BodyMeasurements/UI/BodyCompositionView.swift */; };
+		B18000000000000000000118 /* BodyMeasurements/UI/BodyMeasurementHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000218 /* BodyMeasurements/UI/BodyMeasurementHistoryView.swift */; };
+		B18000000000000000000117 /* BodyMeasurements/UI/BodyMeasurementDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000217 /* BodyMeasurements/UI/BodyMeasurementDetail.swift */; };
+		B18000000000000000000114 /* InBodyTestPDF.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000214 /* InBodyTestPDF.swift */; };
+		B18000000000000000000115 /* BodyMeasurementImportUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000215 /* BodyMeasurementImportUITests.swift */; };
+		B18000000000000000000116 /* InBodyTestPDF.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18000000000000000000214 /* InBodyTestPDF.swift */; };
+		3289DDF7C324A09CAD32C1E7 /* Nutrition/Domain/NutritionDomain.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3B2E3C1740629C01A9D2CFB; };
+		8A74A4B4188FE6077D2363D1 /* Nutrition/Storage/NutritionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6D95FC269CE17F3CD8FFEC5; };
+		1D98B19AF1B162BA9D5BAD14 /* AppData/AppStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = D747E2B57F49B28EF2260B24; };
+		CC2FD37789364E525D9DE2BA /* NutritionDomainTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63993A9727040C2B436896E5; };
+		6EAA20261206000000000003 /* NutritionActiveEnergyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EAA20261206000000000003 /* NutritionActiveEnergyTests.swift */; };
+		6EAA20261206000000000007 /* NutritionActivityGoalTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EAA20261206000000000007 /* NutritionActivityGoalTests.swift */; };
+		6EAA20261206000000000009 /* NutritionCalorieBalanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EAA20261206000000000009 /* NutritionCalorieBalanceTests.swift */; };
+		545A2F921A4DEDA8738F1F4F /* AppData/AppArchive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A60BC832B8828C03A124FB4; };
+		6D8BB0BF9A7B468B2471506D /* AppData/AppDataController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E335CD5069B8214801939A3C; };
+		2B069842125D2CC27E431686 /* Nutrition/UI/NutritionModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E15F46BB843AB3A51DDD80D; };
+		B3B81916750B30CFF5FC9F0F /* AppDataIntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC8BD53BB41CFCBC25D3BEEC; };
+		88C05588B37E3B982CF7FCB0 /* NutritionEditorState.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE4586B789621C3D9066A856 /* NutritionEditorState.swift */; };
+		71AA16E2A67507BFA9A1C913 /* NutritionRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9360C1D3DE73A83ED858C9A8 /* NutritionRootView.swift */; };
+		6EAA20261206000000000002 /* NutritionActiveEnergyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EAA20261206000000000002 /* NutritionActiveEnergyView.swift */; };
+		6EAA20261206000000000006 /* NutritionActivitySettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EAA20261206000000000006 /* NutritionActivitySettingsView.swift */; };
+		6EAA20261206000000000001 /* NutritionActiveEnergy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EAA20261206000000000001 /* NutritionActiveEnergy.swift */; };
+		6EAA20261206000000000005 /* NutritionActivityGoal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EAA20261206000000000005 /* NutritionActivityGoal.swift */; };
+		FA0EEC3CC5655D155659663B /* FoodViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EFD19B25032B884DB309856 /* FoodViews.swift */; };
+		567EFA9CAD2EF42209AC47C6 /* GoalViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 796DE686AA7F7198021B72A0 /* GoalViews.swift */; };
+		DB60CBFE07EDF0610718CD94 /* AppDataView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9720592F19429EE44AB18260 /* AppDataView.swift */; };
+		6E8A6B8B86DAF48C3300FF95 /* NutritionEditorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA19B9A41C1FEE647633626D /* NutritionEditorTests.swift */; };
+		5EBAE4E5609AC45DA4AD055B /* NutritionDiaryUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEBD4D15ABE7E43881AC34BC /* NutritionDiaryUITests.swift */; };
+		6C293C1C0A578E466ED048DD /* AppDataDeviceVerification.swift in Sources */ = {isa = PBXBuildFile; fileRef = 409CF1D34D4BCD71970E43FA /* AppDataDeviceVerification.swift */; };
+		D94CEE0A63AE0B1B27FE78EC /* EnergyMethods.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6BB6D8951DF123294CBB9E0 /* EnergyMethods.swift */; };
+		24CB4A24BE68FB0B254DE87A /* GoalEnergyMethodFields.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBDDB0153D8941686F3707ED /* GoalEnergyMethodFields.swift */; };
+		9CD53CA1205409812DEE2248 /* NutritionEnergyMethodTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4467E26EE4C7F7BB7A88000 /* NutritionEnergyMethodTests.swift */; };
+		C8B32ED97333AFD4D3A872FD /* NutritionEnergyEditorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB43940C72308226C0279F25 /* NutritionEnergyEditorTests.swift */; };
+		29E2DA5100F1CE2039D9E5BD /* NutritionEnergyPersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3183E32EE2186A1B41E11643 /* NutritionEnergyPersistenceTests.swift */; };
+		E22000000000000000000002 /* nutrition-energy-methods.json in Resources */ = {isa = PBXBuildFile; fileRef = E22000000000000000000001 /* nutrition-energy-methods.json */; };
+		E22026121300000000000102 /* BodyHistoryInteractionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E22026121300000000000101 /* BodyHistoryInteractionTests.swift */; };
+		E22026121300000000000202 /* EditorAndHistoryUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E22026121300000000000201 /* EditorAndHistoryUITests.swift */; };
+		C49908E5527056C3B8AD9C5D /* HistoryCarouselScrollingUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DAA6C28EED538C8259AA22; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		200000000000000000000701 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 100000000000000000000020 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 100000000000000000000010;
+			remoteInfo = Lifestyle;
+		};
+		300000000000000000000701 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 100000000000000000000020 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 100000000000000000000010;
+			remoteInfo = Lifestyle;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		7EAA20261206000000000008 /* NutritionActivitySettingsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutritionActivitySettingsUITests.swift; sourceTree = "<group>"; };
+		7EAA20261206000000000010 /* NutritionSummaryUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NutritionSummaryUITests.swift"; sourceTree = "<group>"; };
+		7EAA20261206000000000004 /* NutritionActiveEnergyUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutritionActiveEnergyUITests.swift; sourceTree = "<group>"; };
+		100000000000000000000001 /* Lifestyle.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Lifestyle.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		100000000000000000000201 /* LifestyleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifestyleApp.swift; sourceTree = "<group>"; };
+		100000000000000000000203 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		200000000000000000000001 /* LifestyleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LifestyleUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		300000000000000000000001 /* LifestyleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LifestyleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B18000000000000000000201 /* BodyMeasurements/Domain/BodyMeasurementDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMeasurements/Domain/BodyMeasurementDraft.swift; sourceTree = "<group>"; };
+		B18000000000000000000202 /* BodyMeasurements/Import/InBodyPageLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMeasurements/Import/InBodyPageLayout.swift; sourceTree = "<group>"; };
+		B18000000000000000000203 /* BodyMeasurements/Import/InBodyPDFParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMeasurements/Import/InBodyPDFParser.swift; sourceTree = "<group>"; };
+		B18000000000000000000204 /* InBodyPDFParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InBodyPDFParserTests.swift; sourceTree = "<group>"; };
+		B18000000000000000000205 /* BodyMeasurements/Domain/BodyMeasurement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMeasurements/Domain/BodyMeasurement.swift; sourceTree = "<group>"; };
+		B18000000000000000000206 /* BodyMeasurements/Storage/BodyMeasurementStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMeasurements/Storage/BodyMeasurementStore.swift; sourceTree = "<group>"; };
+		B18000000000000000000207 /* BodyMeasurements/Storage/BodyMeasurementBackup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMeasurements/Storage/BodyMeasurementBackup.swift; sourceTree = "<group>"; };
+		B18000000000000000000208 /* BodyMeasurementStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMeasurementStoreTests.swift; sourceTree = "<group>"; };
+		B18000000000000000000219 /* BodyMeasurementHistoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMeasurementHistoryTests.swift; sourceTree = "<group>"; };
+		B18000000000000000000220 /* BodyMeasurementReviewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMeasurementReviewTests.swift; sourceTree = "<group>"; };
+		B18000000000000000000209 /* BodyMeasurements/Import/BodyPDFFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMeasurements/Import/BodyPDFFile.swift; sourceTree = "<group>"; };
+		B18000000000000000000210 /* BodyMeasurements/UI/BodyMeasurementProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMeasurements/UI/BodyMeasurementProgress.swift; sourceTree = "<group>"; };
+		B18000000000000000000211 /* BodyMeasurements/UI/BodyMeasurementReview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMeasurements/UI/BodyMeasurementReview.swift; sourceTree = "<group>"; };
+		B18000000000000000000212 /* BodyMeasurements/UI/BodyMeasurementImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMeasurements/UI/BodyMeasurementImportView.swift; sourceTree = "<group>"; };
+		B18000000000000000000213 /* BodyMeasurements/UI/BodyCompositionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMeasurements/UI/BodyCompositionView.swift; sourceTree = "<group>"; };
+		B18000000000000000000218 /* BodyMeasurements/UI/BodyMeasurementHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMeasurements/UI/BodyMeasurementHistoryView.swift; sourceTree = "<group>"; };
+		B18000000000000000000217 /* BodyMeasurements/UI/BodyMeasurementDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMeasurements/UI/BodyMeasurementDetail.swift; sourceTree = "<group>"; };
+		B18000000000000000000214 /* InBodyTestPDF.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InBodyTestPDF.swift; sourceTree = "<group>"; };
+		B18000000000000000000215 /* BodyMeasurementImportUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyMeasurementImportUITests.swift; sourceTree = "<group>"; };
+		D3B2E3C1740629C01A9D2CFB /* Nutrition/Domain/NutritionDomain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Nutrition/Domain/NutritionDomain.swift"; sourceTree = "<group>"; };
+		F6D95FC269CE17F3CD8FFEC5 /* Nutrition/Storage/NutritionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Nutrition/Storage/NutritionStore.swift"; sourceTree = "<group>"; };
+		D747E2B57F49B28EF2260B24 /* AppData/AppStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppData/AppStorage.swift"; sourceTree = "<group>"; };
+		63993A9727040C2B436896E5 /* NutritionDomainTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NutritionDomainTests.swift"; sourceTree = "<group>"; };
+		7EAA20261206000000000003 /* NutritionActiveEnergyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NutritionActiveEnergyTests.swift"; sourceTree = "<group>"; };
+		7EAA20261206000000000007 /* NutritionActivityGoalTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NutritionActivityGoalTests.swift"; sourceTree = "<group>"; };
+		7EAA20261206000000000009 /* NutritionCalorieBalanceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NutritionCalorieBalanceTests.swift"; sourceTree = "<group>"; };
+		8A60BC832B8828C03A124FB4 /* AppData/AppArchive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppData/AppArchive.swift"; sourceTree = "<group>"; };
+		E335CD5069B8214801939A3C /* AppData/AppDataController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppData/AppDataController.swift"; sourceTree = "<group>"; };
+		4E15F46BB843AB3A51DDD80D /* Nutrition/UI/NutritionModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Nutrition/UI/NutritionModel.swift"; sourceTree = "<group>"; };
+		CC8BD53BB41CFCBC25D3BEEC /* AppDataIntegrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDataIntegrationTests.swift"; sourceTree = "<group>"; };
+		FE4586B789621C3D9066A856 /* NutritionEditorState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Nutrition/UI/NutritionEditorState.swift"; sourceTree = "<group>"; };
+		9360C1D3DE73A83ED858C9A8 /* NutritionRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Nutrition/UI/NutritionRootView.swift"; sourceTree = "<group>"; };
+		7EAA20261206000000000002 /* NutritionActiveEnergyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Nutrition/UI/NutritionActiveEnergyView.swift"; sourceTree = "<group>"; };
+		7EAA20261206000000000006 /* NutritionActivitySettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Nutrition/UI/NutritionActivitySettingsView.swift"; sourceTree = "<group>"; };
+		7EAA20261206000000000001 /* NutritionActiveEnergy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Nutrition/Domain/NutritionActiveEnergy.swift"; sourceTree = "<group>"; };
+		7EAA20261206000000000005 /* NutritionActivityGoal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Nutrition/Domain/NutritionActivityGoal.swift"; sourceTree = "<group>"; };
+		6EFD19B25032B884DB309856 /* FoodViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Nutrition/UI/FoodViews.swift"; sourceTree = "<group>"; };
+		796DE686AA7F7198021B72A0 /* GoalViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Nutrition/UI/GoalViews.swift"; sourceTree = "<group>"; };
+		9720592F19429EE44AB18260 /* AppDataView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppData/AppDataView.swift"; sourceTree = "<group>"; };
+		AA19B9A41C1FEE647633626D /* NutritionEditorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutritionEditorTests.swift; sourceTree = "<group>"; };
+		DEBD4D15ABE7E43881AC34BC /* NutritionDiaryUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutritionDiaryUITests.swift; sourceTree = "<group>"; };
+		409CF1D34D4BCD71970E43FA /* AppDataDeviceVerification.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppData/AppDataDeviceVerification.swift"; sourceTree = "<group>"; };
+		D6BB6D8951DF123294CBB9E0 /* EnergyMethods.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Nutrition/Domain/EnergyMethods.swift"; sourceTree = "<group>"; };
+		CBDDB0153D8941686F3707ED /* GoalEnergyMethodFields.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Nutrition/UI/GoalEnergyMethodFields.swift"; sourceTree = "<group>"; };
+		B4467E26EE4C7F7BB7A88000 /* NutritionEnergyMethodTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NutritionEnergyMethodTests.swift"; sourceTree = "<group>"; };
+		DB43940C72308226C0279F25 /* NutritionEnergyEditorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NutritionEnergyEditorTests.swift"; sourceTree = "<group>"; };
+		3183E32EE2186A1B41E11643 /* NutritionEnergyPersistenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NutritionEnergyPersistenceTests.swift"; sourceTree = "<group>"; };
+		E22000000000000000000001 /* nutrition-energy-methods.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "../docs/fixtures/nutrition-energy-methods.json"; sourceTree = "<group>"; };
+		E22026121300000000000101 /* BodyHistoryInteractionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyHistoryInteractionTests.swift; sourceTree = "<group>"; };
+		E22026121300000000000201 /* EditorAndHistoryUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorAndHistoryUITests.swift; sourceTree = "<group>"; };
+		18DAA6C28EED538C8259AA22 /* HistoryCarouselScrollingUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryCarouselScrollingUITests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		100000000000000000000301 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		100000000000000000000401 = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000402 /* Lifestyle */,
+				200000000000000000000402 /* LifestyleUITests */,
+				300000000000000000000402 /* LifestyleTests */,
+				100000000000000000000403 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		100000000000000000000402 /* Lifestyle */ = {
+			isa = PBXGroup;
+			children = (
+				CBDDB0153D8941686F3707ED /* GoalEnergyMethodFields.swift */,
+				D6BB6D8951DF123294CBB9E0 /* EnergyMethods.swift */,
+				409CF1D34D4BCD71970E43FA /* AppDataDeviceVerification.swift */,
+				9720592F19429EE44AB18260 /* AppDataView.swift */,
+				796DE686AA7F7198021B72A0 /* GoalViews.swift */,
+				6EFD19B25032B884DB309856 /* FoodViews.swift */,
+				9360C1D3DE73A83ED858C9A8 /* NutritionRootView.swift */,
+				7EAA20261206000000000002 /* NutritionActiveEnergyView.swift */,
+				7EAA20261206000000000006 /* NutritionActivitySettingsView.swift */,
+				7EAA20261206000000000001 /* NutritionActiveEnergy.swift */,
+				7EAA20261206000000000005 /* NutritionActivityGoal.swift */,
+				FE4586B789621C3D9066A856 /* NutritionEditorState.swift */,
+				4E15F46BB843AB3A51DDD80D /* Nutrition/UI/NutritionModel.swift */,
+				E335CD5069B8214801939A3C /* AppData/AppDataController.swift */,
+				8A60BC832B8828C03A124FB4 /* AppData/AppArchive.swift */,
+				D747E2B57F49B28EF2260B24 /* AppData/AppStorage.swift */,
+				F6D95FC269CE17F3CD8FFEC5 /* Nutrition/Storage/NutritionStore.swift */,
+				D3B2E3C1740629C01A9D2CFB /* Nutrition/Domain/NutritionDomain.swift */,
+				B18000000000000000000209 /* BodyMeasurements/Import/BodyPDFFile.swift */,
+				B18000000000000000000210 /* BodyMeasurements/UI/BodyMeasurementProgress.swift */,
+				B18000000000000000000211 /* BodyMeasurements/UI/BodyMeasurementReview.swift */,
+				B18000000000000000000212 /* BodyMeasurements/UI/BodyMeasurementImportView.swift */,
+				B18000000000000000000213 /* BodyMeasurements/UI/BodyCompositionView.swift */,
+				B18000000000000000000218 /* BodyMeasurements/UI/BodyMeasurementHistoryView.swift */,
+				B18000000000000000000217 /* BodyMeasurements/UI/BodyMeasurementDetail.swift */,
+				100000000000000000000201 /* LifestyleApp.swift */,
+				B18000000000000000000201 /* BodyMeasurements/Domain/BodyMeasurementDraft.swift */,
+				B18000000000000000000202 /* BodyMeasurements/Import/InBodyPageLayout.swift */,
+				B18000000000000000000203 /* BodyMeasurements/Import/InBodyPDFParser.swift */,
+				B18000000000000000000205 /* BodyMeasurements/Domain/BodyMeasurement.swift */,
+				B18000000000000000000206 /* BodyMeasurements/Storage/BodyMeasurementStore.swift */,
+				B18000000000000000000207 /* BodyMeasurements/Storage/BodyMeasurementBackup.swift */,
+				100000000000000000000203 /* Assets.xcassets */,
+			);
+			path = Lifestyle;
+			sourceTree = "<group>";
+		};
+		100000000000000000000403 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000001 /* Lifestyle.app */,
+				200000000000000000000001 /* LifestyleUITests.xctest */,
+				300000000000000000000001 /* LifestyleTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		200000000000000000000402 /* LifestyleUITests */ = {
+			isa = PBXGroup;
+			children = (
+				18DAA6C28EED538C8259AA22 /* HistoryCarouselScrollingUITests.swift */,
+				E22026121300000000000201 /* EditorAndHistoryUITests.swift */,
+				DEBD4D15ABE7E43881AC34BC /* NutritionDiaryUITests.swift */,
+				7EAA20261206000000000004 /* NutritionActiveEnergyUITests.swift */,
+				7EAA20261206000000000008 /* NutritionActivitySettingsUITests.swift */,
+				7EAA20261206000000000010 /* NutritionSummaryUITests.swift */,
+				B18000000000000000000215 /* BodyMeasurementImportUITests.swift */,
+			);
+			path = LifestyleUITests;
+			sourceTree = "<group>";
+		};
+		300000000000000000000402 /* LifestyleTests */ = {
+			isa = PBXGroup;
+			children = (
+				E22026121300000000000101 /* BodyHistoryInteractionTests.swift */,
+				E22000000000000000000001 /* nutrition-energy-methods.json */,
+				3183E32EE2186A1B41E11643 /* NutritionEnergyPersistenceTests.swift */,
+				DB43940C72308226C0279F25 /* NutritionEnergyEditorTests.swift */,
+				B4467E26EE4C7F7BB7A88000 /* NutritionEnergyMethodTests.swift */,
+				AA19B9A41C1FEE647633626D /* NutritionEditorTests.swift */,
+				CC8BD53BB41CFCBC25D3BEEC /* AppDataIntegrationTests.swift */,
+				63993A9727040C2B436896E5 /* NutritionDomainTests.swift */,
+				7EAA20261206000000000003 /* NutritionActiveEnergyTests.swift */,
+				7EAA20261206000000000007 /* NutritionActivityGoalTests.swift */,
+				7EAA20261206000000000009 /* NutritionCalorieBalanceTests.swift */,
+				B18000000000000000000214 /* InBodyTestPDF.swift */,
+				B18000000000000000000204 /* InBodyPDFParserTests.swift */,
+				B18000000000000000000208 /* BodyMeasurementStoreTests.swift */,
+				B18000000000000000000219 /* BodyMeasurementHistoryTests.swift */,
+				B18000000000000000000220 /* BodyMeasurementReviewTests.swift */,
+			);
+			path = LifestyleTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		100000000000000000000010 /* Lifestyle */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 100000000000000000000501 /* Build configuration list for PBXNativeTarget "Lifestyle" */;
+			buildPhases = (
+				100000000000000000000302 /* Sources */,
+				100000000000000000000301 /* Frameworks */,
+				100000000000000000000303 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Lifestyle;
+			productName = Lifestyle;
+			productReference = 100000000000000000000001 /* Lifestyle.app */;
+			productType = "com.apple.product-type.application";
+		};
+		200000000000000000000010 /* LifestyleUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 200000000000000000000501 /* Build configuration list for PBXNativeTarget "LifestyleUITests" */;
+			buildPhases = (
+				200000000000000000000302 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				200000000000000000000702 /* PBXTargetDependency */,
+			);
+			name = LifestyleUITests;
+			productName = LifestyleUITests;
+			productReference = 200000000000000000000001 /* LifestyleUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		300000000000000000000010 /* LifestyleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 300000000000000000000501 /* Build configuration list for PBXNativeTarget "LifestyleTests" */;
+			buildPhases = (
+				300000000000000000000302 /* Sources */,
+				E22000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				300000000000000000000702 /* PBXTargetDependency */,
+			);
+			name = LifestyleTests;
+			productName = LifestyleTests;
+			productReference = 300000000000000000000001 /* LifestyleTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		100000000000000000000020 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2710;
+				TargetAttributes = {
+					100000000000000000000010 = {
+						CreatedOnToolsVersion = 27.0;
+						SystemCapabilities = {com.apple.HealthKit = {enabled = 1; }; };
+					};
+				};
+			};
+			buildConfigurationList = 100000000000000000000502 /* Build configuration list for PBXProject "Lifestyle" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				Base,
+			);
+			mainGroup = 100000000000000000000401;
+			productRefGroup = 100000000000000000000403 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				100000000000000000000010 /* Lifestyle */,
+				200000000000000000000010 /* LifestyleUITests */,
+				300000000000000000000010 /* LifestyleTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		100000000000000000000303 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000103 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E22000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E22000000000000000000002 /* nutrition-energy-methods.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		100000000000000000000302 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24CB4A24BE68FB0B254DE87A /* GoalEnergyMethodFields.swift in Sources */,
+				D94CEE0A63AE0B1B27FE78EC /* EnergyMethods.swift in Sources */,
+				6C293C1C0A578E466ED048DD /* AppDataDeviceVerification.swift in Sources */,
+				DB60CBFE07EDF0610718CD94 /* AppDataView.swift in Sources */,
+				567EFA9CAD2EF42209AC47C6 /* GoalViews.swift in Sources */,
+				FA0EEC3CC5655D155659663B /* FoodViews.swift in Sources */,
+				71AA16E2A67507BFA9A1C913 /* NutritionRootView.swift in Sources */,
+				6EAA20261206000000000002 /* NutritionActiveEnergyView.swift in Sources */,
+				6EAA20261206000000000006 /* NutritionActivitySettingsView.swift in Sources */,
+				6EAA20261206000000000001 /* NutritionActiveEnergy.swift in Sources */,
+				6EAA20261206000000000005 /* NutritionActivityGoal.swift in Sources */,
+				88C05588B37E3B982CF7FCB0 /* NutritionEditorState.swift in Sources */,
+				2B069842125D2CC27E431686 /* Nutrition/UI/NutritionModel.swift in Sources */,
+				6D8BB0BF9A7B468B2471506D /* AppData/AppDataController.swift in Sources */,
+				545A2F921A4DEDA8738F1F4F /* AppData/AppArchive.swift in Sources */,
+				1D98B19AF1B162BA9D5BAD14 /* AppData/AppStorage.swift in Sources */,
+				8A74A4B4188FE6077D2363D1 /* Nutrition/Storage/NutritionStore.swift in Sources */,
+				3289DDF7C324A09CAD32C1E7 /* Nutrition/Domain/NutritionDomain.swift in Sources */,
+				B18000000000000000000109 /* BodyMeasurements/Import/BodyPDFFile.swift in Sources */,
+				B18000000000000000000110 /* BodyMeasurements/UI/BodyMeasurementProgress.swift in Sources */,
+				B18000000000000000000111 /* BodyMeasurements/UI/BodyMeasurementReview.swift in Sources */,
+				B18000000000000000000112 /* BodyMeasurements/UI/BodyMeasurementImportView.swift in Sources */,
+				B18000000000000000000113 /* BodyMeasurements/UI/BodyCompositionView.swift in Sources */,
+				B18000000000000000000118 /* BodyMeasurements/UI/BodyMeasurementHistoryView.swift in Sources */,
+				B18000000000000000000117 /* BodyMeasurements/UI/BodyMeasurementDetail.swift in Sources */,
+				100000000000000000000101 /* LifestyleApp.swift in Sources */,
+				B18000000000000000000101 /* BodyMeasurements/Domain/BodyMeasurementDraft.swift in Sources */,
+				B18000000000000000000102 /* BodyMeasurements/Import/InBodyPageLayout.swift in Sources */,
+				B18000000000000000000103 /* BodyMeasurements/Import/InBodyPDFParser.swift in Sources */,
+				B18000000000000000000105 /* BodyMeasurements/Domain/BodyMeasurement.swift in Sources */,
+				B18000000000000000000106 /* BodyMeasurements/Storage/BodyMeasurementStore.swift in Sources */,
+				B18000000000000000000107 /* BodyMeasurements/Storage/BodyMeasurementBackup.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		200000000000000000000302 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C49908E5527056C3B8AD9C5D /* HistoryCarouselScrollingUITests.swift in Sources */,
+				E22026121300000000000202 /* EditorAndHistoryUITests.swift in Sources */,
+				5EBAE4E5609AC45DA4AD055B /* NutritionDiaryUITests.swift in Sources */,
+				6EAA20261206000000000004 /* NutritionActiveEnergyUITests.swift in Sources */,
+				6EAA20261206000000000008 /* NutritionActivitySettingsUITests.swift in Sources */,
+				6EAA20261206000000000010 /* NutritionSummaryUITests.swift in Sources */,
+				B18000000000000000000115 /* BodyMeasurementImportUITests.swift in Sources */,
+				B18000000000000000000116 /* InBodyTestPDF.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		300000000000000000000302 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E22026121300000000000102 /* BodyHistoryInteractionTests.swift in Sources */,
+				29E2DA5100F1CE2039D9E5BD /* NutritionEnergyPersistenceTests.swift in Sources */,
+				C8B32ED97333AFD4D3A872FD /* NutritionEnergyEditorTests.swift in Sources */,
+				9CD53CA1205409812DEE2248 /* NutritionEnergyMethodTests.swift in Sources */,
+				6E8A6B8B86DAF48C3300FF95 /* NutritionEditorTests.swift in Sources */,
+				B3B81916750B30CFF5FC9F0F /* AppDataIntegrationTests.swift in Sources */,
+				CC2FD37789364E525D9DE2BA /* NutritionDomainTests.swift in Sources */,
+				6EAA20261206000000000003 /* NutritionActiveEnergyTests.swift in Sources */,
+				6EAA20261206000000000007 /* NutritionActivityGoalTests.swift in Sources */,
+				6EAA20261206000000000009 /* NutritionCalorieBalanceTests.swift in Sources */,
+				B18000000000000000000114 /* InBodyTestPDF.swift in Sources */,
+				B18000000000000000000104 /* InBodyPDFParserTests.swift in Sources */,
+				B18000000000000000000108 /* BodyMeasurementStoreTests.swift in Sources */,
+				B18000000000000000000119 /* BodyMeasurementHistoryTests.swift in Sources */,
+				B18000000000000000000120 /* BodyMeasurementReviewTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		200000000000000000000702 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 100000000000000000000010 /* Lifestyle */;
+			targetProxy = 200000000000000000000701 /* PBXContainerItemProxy */;
+		};
+		300000000000000000000702 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 100000000000000000000010 /* Lifestyle */;
+			targetProxy = 300000000000000000000701 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		100000000000000000000601 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		100000000000000000000602 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		100000000000000000000603 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Lifestyle/Lifestyle.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Lifestyle;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Lifestyle читает активную энергию за выбранный день.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lifestyle.portfolio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		100000000000000000000604 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Lifestyle/Lifestyle.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Lifestyle;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Lifestyle читает активную энергию за выбранный день.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lifestyle.portfolio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		200000000000000000000603 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lifestyle.portfolio.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Lifestyle;
+			};
+			name = Debug;
+		};
+		200000000000000000000604 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lifestyle.portfolio.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Lifestyle;
+			};
+			name = Release;
+		};
+		300000000000000000000603 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lifestyle.portfolio.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Lifestyle.app/Lifestyle";
+			};
+			name = Debug;
+		};
+		300000000000000000000604 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lifestyle.portfolio.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Lifestyle.app/Lifestyle";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		100000000000000000000501 /* Build configuration list for PBXNativeTarget "Lifestyle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				100000000000000000000603 /* Debug */,
+				100000000000000000000604 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		100000000000000000000502 /* Build configuration list for PBXProject "Lifestyle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				100000000000000000000601 /* Debug */,
+				100000000000000000000602 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		200000000000000000000501 /* Build configuration list for PBXNativeTarget "LifestyleUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				200000000000000000000603 /* Debug */,
+				200000000000000000000604 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		300000000000000000000501 /* Build configuration list for PBXNativeTarget "LifestyleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				300000000000000000000603 /* Debug */,
+				300000000000000000000604 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 100000000000000000000020 /* Project object */;
+}
